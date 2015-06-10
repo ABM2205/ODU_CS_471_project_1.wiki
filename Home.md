@@ -1,0 +1,1 @@
+- set up QT enviroment
