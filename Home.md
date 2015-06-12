@@ -1,7 +1,6 @@
 Tasks:
 - set up QT environment
 
-
 Link to visual studio addin: http://download.qt.io/official_releases/vsaddin/
 
 If you get an error when trying to create a Qt project:
