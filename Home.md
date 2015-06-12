@@ -1,4 +1,4 @@
-- set up QT enviroment
+- set up QT environment
 
 - link to visual studio addin: http://download.qt.io/official_releases/vsaddin/
 
