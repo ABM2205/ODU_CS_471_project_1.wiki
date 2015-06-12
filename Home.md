@@ -1,6 +1,6 @@
 - set up QT environment
 
-- link to visual studio addin: http://download.qt.io/official_releases/vsaddin/
+Link to visual studio addin: http://download.qt.io/official_releases/vsaddin/
 
 If you get an error when trying to create a Qt project:
 - Close out of the new project window
