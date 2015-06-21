@@ -14,4 +14,4 @@ If you get errors while building project:
 - Select msvc2013_64 and hit OK.
 - Reload Visual Studio to get rid of intellisense errors (red underlines everywhere)
 
-Quick UI layout? http://puu.sh/ixt3W/957c8a9838.png
+Something kind of like this? http://puu.sh/ixt3W/957c8a9838.png
